@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "DF40C-50DS-0-4V-51") (type "KiCad") (uri "${KIPRJMOD}/3rd-party-libs/DF40C-50DS-0-4V-51/DF40C-50DS-0-4V-51.kicad_sym") (options "") (descr ""))
+)
