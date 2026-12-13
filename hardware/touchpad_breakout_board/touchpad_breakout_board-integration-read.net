@@ -1,0 +1,1432 @@
+(export
+	(version "E")
+	(design
+		(source "/Users/micumanski/Documents/projects/a1706-touchpad-re/hardware/touchpad_breakout_board/touchpad_breakout_board.kicad_sch")
+		(date "2026-10-05T18:04:42")
+		(tool "Eeschema 10.0.6")
+		(sheet
+			(number "1")
+			(name "/")
+			(tstamps "/")
+			(title_block
+				(title)
+				(company)
+				(rev)
+				(date)
+				(source "touchpad_breakout_board.kicad_sch")
+				(comment
+					(number "1")
+					(value "")
+				)
+				(comment
+					(number "2")
+					(value "")
+				)
+				(comment
+					(number "3")
+					(value "")
+				)
+				(comment
+					(number "4")
+					(value "")
+				)
+				(comment
+					(number "5")
+					(value "")
+				)
+				(comment
+					(number "6")
+					(value "")
+				)
+				(comment
+					(number "7")
+					(value "")
+				)
+				(comment
+					(number "8")
+					(value "")
+				)
+				(comment
+					(number "9")
+					(value "")
+				)
+			)
+		)
+	)
+	(components
+		(comp
+			(ref "J1")
+			(value "TPAD_J4501_DF40C_50DS")
+			(footprint "DF40C-50DS-0-4V-51:Hirose_DF40C-50DS-0.4V_2x25_P0.4mm")
+			(datasheet "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
+			(description "TPAD connector J4501; DF40C-50DS-0.4V(51); named pins from supplied schematic")
+			(fields
+				(field
+					(name "Footprint") "DF40C-50DS-0-4V-51:Hirose_DF40C-50DS-0.4V_2x25_P0.4mm")
+				(field
+					(name "Datasheet") "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
+				(field
+					(name "Description") "TPAD connector J4501; DF40C-50DS-0.4V(51); named pins from supplied schematic")
+			)
+			(libsource
+				(lib "DF40C-50DS-0-4V-51")
+				(part "TPAD_J4501_DF40C_50DS")
+				(description "TPAD connector J4501; DF40C-50DS-0.4V(51); named pins from supplied schematic")
+			)
+			(property
+				(name "Sheetname")
+				(value "touchpad_breakout_board")
+			)
+			(property
+				(name "Sheetfile")
+				(value "touchpad_breakout_board.kicad_sch")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "0e01100d-16b3-4125-b182-2955196326b4")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "10")
+						)
+						(pin
+							(num "12")
+						)
+						(pin
+							(num "14")
+						)
+						(pin
+							(num "16")
+						)
+						(pin
+							(num "18")
+						)
+						(pin
+							(num "20")
+						)
+						(pin
+							(num "22")
+						)
+						(pin
+							(num "24")
+						)
+						(pin
+							(num "26")
+						)
+						(pin
+							(num "28")
+						)
+						(pin
+							(num "30")
+						)
+						(pin
+							(num "32")
+						)
+						(pin
+							(num "34")
+						)
+						(pin
+							(num "36")
+						)
+						(pin
+							(num "38")
+						)
+						(pin
+							(num "40")
+						)
+						(pin
+							(num "42")
+						)
+						(pin
+							(num "44")
+						)
+						(pin
+							(num "46")
+						)
+						(pin
+							(num "48")
+						)
+						(pin
+							(num "50")
+						)
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "11")
+						)
+						(pin
+							(num "13")
+						)
+						(pin
+							(num "15")
+						)
+						(pin
+							(num "17")
+						)
+						(pin
+							(num "19")
+						)
+						(pin
+							(num "21")
+						)
+						(pin
+							(num "23")
+						)
+						(pin
+							(num "25")
+						)
+						(pin
+							(num "27")
+						)
+						(pin
+							(num "29")
+						)
+						(pin
+							(num "31")
+						)
+						(pin
+							(num "33")
+						)
+						(pin
+							(num "35")
+						)
+						(pin
+							(num "37")
+						)
+						(pin
+							(num "39")
+						)
+						(pin
+							(num "41")
+						)
+						(pin
+							(num "43")
+						)
+						(pin
+							(num "45")
+						)
+						(pin
+							(num "47")
+						)
+						(pin
+							(num "49")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J2")
+			(value "Conn_01x10")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x10")
+				(description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "touchpad_breakout_board")
+			)
+			(property
+				(name "Sheetfile")
+				(value "touchpad_breakout_board.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b892fa42-999c-4457-933c-7290204d0654")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J3")
+			(value "Conn_01x10")
+			(footprint "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical")
+			(description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x10")
+				(description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "touchpad_breakout_board")
+			)
+			(property
+				(name "Sheetfile")
+				(value "touchpad_breakout_board.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "160fc64b-0ca6-489c-896b-0ff74b0bcab1")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+						(pin
+							(num "5")
+						)
+						(pin
+							(num "6")
+						)
+						(pin
+							(num "7")
+						)
+						(pin
+							(num "8")
+						)
+						(pin
+							(num "9")
+						)
+						(pin
+							(num "10")
+						)
+					)
+				)
+			)
+		)
+		(comp
+			(ref "J4")
+			(value "Conn_01x04")
+			(footprint "JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(fields
+				(field
+					(name "Footprint") "JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical")
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(libsource
+				(lib "Connector_Generic")
+				(part "Conn_01x04")
+				(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(property
+				(name "Sheetname")
+				(value "touchpad_breakout_board")
+			)
+			(property
+				(name "Sheetfile")
+				(value "touchpad_breakout_board.kicad_sch")
+			)
+			(property
+				(name "ki_keywords")
+				(value "connector")
+			)
+			(property
+				(name "ki_fp_filters")
+				(value "Connector*:*_1x??_*")
+			)
+			(sheetpath
+				(names "/")
+				(tstamps "/")
+			)
+			(tstamps "b1161bfd-d8f6-46a3-97f6-f208acc87fb0")
+			(units
+				(unit
+					(name "A")
+					(pins
+						(pin
+							(num "1")
+						)
+						(pin
+							(num "2")
+						)
+						(pin
+							(num "3")
+						)
+						(pin
+							(num "4")
+						)
+					)
+				)
+			)
+		)
+	)
+	(groups)
+	(variants)
+	(libparts
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x04")
+			(description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x04")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "Connector_Generic")
+			(part "Conn_01x10")
+			(description "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			(footprints
+				(fp "Connector*:*_1x??_*")
+			)
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "Conn_01x10")
+				(field
+					(name "Footprint")
+				)
+				(field
+					(name "Datasheet")
+				)
+				(field
+					(name "Description") "Generic connector, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "Pin_1")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "Pin_2")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "Pin_3")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "Pin_4")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "Pin_5")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "Pin_6")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "Pin_7")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "Pin_8")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "Pin_9")
+					(type "passive")
+				)
+				(pin
+					(num "10")
+					(name "Pin_10")
+					(type "passive")
+				)
+			)
+		)
+		(libpart
+			(lib "DF40C-50DS-0-4V-51")
+			(part "TPAD_J4501_DF40C_50DS")
+			(description "TPAD connector J4501; DF40C-50DS-0.4V(51); named pins from supplied schematic")
+			(docs "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
+			(fields
+				(field
+					(name "Reference") "J")
+				(field
+					(name "Value") "TPAD_J4501_DF40C_50DS")
+				(field
+					(name "Footprint") "TPAD:Hirose_DF40C-50DS-0.4V_2x25_P0.4mm")
+				(field
+					(name "Datasheet") "https://www.hirose.com/en/product/document?clcode=&productname=&series=DF40&documenttype=Catalog&lang=en&documentid=en_DF40_CAT")
+				(field
+					(name "Description") "TPAD connector J4501; DF40C-50DS-0.4V(51); named pins from supplied schematic")
+			)
+			(pins
+				(pin
+					(num "1")
+					(name "SMC_LID")
+					(type "passive")
+				)
+				(pin
+					(num "2")
+					(name "SMBUS_SMC_3_SCL")
+					(type "passive")
+				)
+				(pin
+					(num "3")
+					(name "SMC_PME_S4_WAKE_L")
+					(type "passive")
+				)
+				(pin
+					(num "4")
+					(name "SMBUS_SMC_3_SDA")
+					(type "passive")
+				)
+				(pin
+					(num "5")
+					(name "SMC_ACTUATOR_DISABLE_L")
+					(type "passive")
+				)
+				(pin
+					(num "6")
+					(name "KBD_INT_L")
+					(type "passive")
+				)
+				(pin
+					(num "7")
+					(name "TPAD_SPI_INT_CONN_L")
+					(type "passive")
+				)
+				(pin
+					(num "8")
+					(name "KBD_I2C_SDA")
+					(type "passive")
+				)
+				(pin
+					(num "9")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "10")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "11")
+					(name "TPAD_SPI_MOSI_R")
+					(type "passive")
+				)
+				(pin
+					(num "12")
+					(name "KBD_I2C_SCL")
+					(type "passive")
+				)
+				(pin
+					(num "13")
+					(name "TPAD_SPI_CS_CONN_R_L")
+					(type "passive")
+				)
+				(pin
+					(num "14")
+					(name "KBD_BLC_XBLANK")
+					(type "passive")
+				)
+				(pin
+					(num "15")
+					(name "TPAD_SPI_MISO_R")
+					(type "passive")
+				)
+				(pin
+					(num "16")
+					(name "KBD_BLC_GSSIN")
+					(type "passive")
+				)
+				(pin
+					(num "17")
+					(name "TPAD_SPI_IF_EN_CONN")
+					(type "passive")
+				)
+				(pin
+					(num "18")
+					(name "KBD_BLC_GSSOUT")
+					(type "passive")
+				)
+				(pin
+					(num "19")
+					(name "TPAD_SPI_CLK_R")
+					(type "passive")
+				)
+				(pin
+					(num "20")
+					(name "KBD_BLC_GSSCK")
+					(type "passive")
+				)
+				(pin
+					(num "21")
+					(name "PP5V_S4_TPAD_CONN")
+					(type "power_in")
+				)
+				(pin
+					(num "22")
+					(name "KBD_BLC_GSLAT")
+					(type "passive")
+				)
+				(pin
+					(num "23")
+					(name "PP5V_S4_TPAD_CONN")
+					(type "power_in")
+				)
+				(pin
+					(num "24")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "25")
+					(name "PP3V3_S4_TPAD")
+					(type "input")
+				)
+				(pin
+					(num "26")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "27")
+					(name "PP3V3_S4_TPAD")
+					(type "input")
+				)
+				(pin
+					(num "28")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "29")
+					(name "PP3V3_S0")
+					(type "input")
+				)
+				(pin
+					(num "30")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "31")
+					(name "SMC_VIBE_L")
+					(type "passive")
+				)
+				(pin
+					(num "32")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "33")
+					(name "GND")
+					(type "power_in")
+				)
+				(pin
+					(num "34")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "35")
+					(name "GND")
+					(type "input")
+				)
+				(pin
+					(num "36")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "37")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "38")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "39")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "40")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "41")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "42")
+					(name "ACT_GND")
+					(type "input")
+				)
+				(pin
+					(num "43")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+				(pin
+					(num "44")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+				(pin
+					(num "45")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+				(pin
+					(num "46")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+				(pin
+					(num "47")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+				(pin
+					(num "48")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+				(pin
+					(num "49")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+				(pin
+					(num "50")
+					(name "PPVIN_S4_TPAD_FUSE")
+					(type "input")
+				)
+			)
+		)
+	)
+	(libraries
+		(library
+			(logical "Connector_Generic")
+			(uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
+		)
+		(library
+			(logical "DF40C-50DS-0-4V-51")
+			(uri "${KIPRJMOD}/3rd-party-libs/DF40C-50DS-0-4V-51/DF40C-50DS-0-4V-51.kicad_sym")
+		)
+	)
+	(nets
+		(net
+			(code "1")
+			(name "+3V3")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "25")
+				(pinfunction "PP3V3_S4_TPAD_25")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "27")
+				(pinfunction "PP3V3_S4_TPAD_27")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "29")
+				(pinfunction "PP3V3_S0_29")
+				(pintype "input")
+			)
+			(node
+				(ref "J4")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "2")
+			(name "+5V")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "21")
+				(pinfunction "PP5V_S4_TPAD_CONN_21")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "23")
+				(pinfunction "PP5V_S4_TPAD_CONN_23")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J4")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "3")
+			(name "GND")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "10")
+				(pinfunction "GND_10")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "24")
+				(pinfunction "GND_24")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "26")
+				(pinfunction "GND_26")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "28")
+				(pinfunction "GND_28")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "30")
+				(pinfunction "GND_30")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "32")
+				(pinfunction "GND_32")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "33")
+				(pinfunction "GND_33")
+				(pintype "power_in")
+			)
+			(node
+				(ref "J1")
+				(pin "34")
+				(pinfunction "ACT_GND_34")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "35")
+				(pinfunction "GND_35")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "36")
+				(pinfunction "ACT_GND_36")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "37")
+				(pinfunction "ACT_GND_37")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "38")
+				(pinfunction "ACT_GND_38")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "39")
+				(pinfunction "ACT_GND_39")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "40")
+				(pinfunction "ACT_GND_40")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "41")
+				(pinfunction "ACT_GND_41")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "42")
+				(pinfunction "ACT_GND_42")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "9")
+				(pinfunction "GND_9")
+				(pintype "input")
+			)
+			(node
+				(ref "J4")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "4")
+			(name "Net-(J1-KBD_BLC_GSLAT)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "22")
+				(pinfunction "KBD_BLC_GSLAT_22")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "5")
+			(name "Net-(J1-KBD_BLC_GSSCK)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "20")
+				(pinfunction "KBD_BLC_GSSCK_20")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "6")
+			(name "Net-(J1-KBD_BLC_GSSIN)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "16")
+				(pinfunction "KBD_BLC_GSSIN_16")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "7")
+			(name "Net-(J1-KBD_BLC_GSSOUT)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "18")
+				(pinfunction "KBD_BLC_GSSOUT_18")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "8")
+			(name "Net-(J1-KBD_BLC_XBLANK)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "14")
+				(pinfunction "KBD_BLC_XBLANK_14")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "9")
+			(name "Net-(J1-KBD_I2C_SCL)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "12")
+				(pinfunction "KBD_I2C_SCL_12")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "10")
+			(name "Net-(J1-KBD_I2C_SDA)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "8")
+				(pinfunction "KBD_I2C_SDA_8")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "11")
+			(name "Net-(J1-KBD_INT_L)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "6")
+				(pinfunction "KBD_INT_L_6")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "12")
+			(name "Net-(J1-SMBUS_SMC_3_SCL)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "2")
+				(pinfunction "SMBUS_SMC_3_SCL_2")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "13")
+			(name "Net-(J1-SMBUS_SMC_3_SDA)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "4")
+				(pinfunction "SMBUS_SMC_3_SDA_4")
+				(pintype "passive")
+			)
+			(node
+				(ref "J2")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "14")
+			(name "Net-(J1-SMC_ACTUATOR_DISABLE_L)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "5")
+				(pinfunction "SMC_ACTUATOR_DISABLE_L_5")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "3")
+				(pinfunction "Pin_3_3")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "15")
+			(name "Net-(J1-SMC_LID)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "1")
+				(pinfunction "SMC_LID_1")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "1")
+				(pinfunction "Pin_1_1")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "16")
+			(name "Net-(J1-SMC_PME_S4_WAKE_L)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "3")
+				(pinfunction "SMC_PME_S4_WAKE_L_3")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "2")
+				(pinfunction "Pin_2_2")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "17")
+			(name "Net-(J1-SMC_VIBE_L)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "31")
+				(pinfunction "SMC_VIBE_L_31")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "10")
+				(pinfunction "Pin_10_10")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "18")
+			(name "Net-(J1-TPAD_SPI_CLK_R)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "19")
+				(pinfunction "TPAD_SPI_CLK_R_19")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "9")
+				(pinfunction "Pin_9_9")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "19")
+			(name "Net-(J1-TPAD_SPI_CS_CONN_R_L)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "13")
+				(pinfunction "TPAD_SPI_CS_CONN_R_L_13")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "6")
+				(pinfunction "Pin_6_6")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "20")
+			(name "Net-(J1-TPAD_SPI_IF_EN_CONN)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "17")
+				(pinfunction "TPAD_SPI_IF_EN_CONN_17")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "8")
+				(pinfunction "Pin_8_8")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "21")
+			(name "Net-(J1-TPAD_SPI_INT_CONN_L)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "7")
+				(pinfunction "TPAD_SPI_INT_CONN_L_7")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "22")
+			(name "Net-(J1-TPAD_SPI_MISO_R)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "15")
+				(pinfunction "TPAD_SPI_MISO_R_15")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "7")
+				(pinfunction "Pin_7_7")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "23")
+			(name "Net-(J1-TPAD_SPI_MOSI_R)")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "11")
+				(pinfunction "TPAD_SPI_MOSI_R_11")
+				(pintype "passive")
+			)
+			(node
+				(ref "J3")
+				(pin "5")
+				(pinfunction "Pin_5_5")
+				(pintype "passive")
+			)
+		)
+		(net
+			(code "24")
+			(name "VCC")
+			(class "Default")
+			(node
+				(ref "J1")
+				(pin "43")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_43")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "44")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_44")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "45")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_45")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "46")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_46")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "47")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_47")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "48")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_48")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "49")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_49")
+				(pintype "input")
+			)
+			(node
+				(ref "J1")
+				(pin "50")
+				(pinfunction "PPVIN_S4_TPAD_FUSE_50")
+				(pintype "input")
+			)
+			(node
+				(ref "J4")
+				(pin "4")
+				(pinfunction "Pin_4_4")
+				(pintype "passive")
+			)
+		)
+	)
+)
